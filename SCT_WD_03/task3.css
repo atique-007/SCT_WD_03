@@ -1,0 +1,25 @@
+:root{--bg:#0f1724;--card:#0b1220;--accent:#7c3aed;--muted:#94a3b8;--cell:#0b1227}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;background:linear-gradient(180deg,#071021 0%,#071827 60%);color:#e6eef8;display:flex;align-items:center;justify-content:center;min-height:100vh;padding:24px}
+.app{width:100%;max-width:880px;background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(0,0,0,0.05));border-radius:14px;padding:20px;box-shadow:0 8px 30px rgba(2,6,23,0.6)}
+.header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+h1{margin:0;font-size:20px}
+.controls{display:flex;gap:10px;align-items:center}
+select, button{padding:8px 12px;border-radius:8px;border:none;background:#061226;color:#e6eef8;cursor:pointer}
+.board-and-sidebar{display:grid;grid-template-columns:1fr 260px;gap:18px;margin-top:16px}
+.board{background:linear-gradient(180deg,#061426,#041220);padding:18px;border-radius:12px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.cell{aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#021425,#041e2a);border-radius:10px;font-size:48px;font-weight:700;user-select:none;cursor:pointer;transition:transform .12s ease,box-shadow .12s}
+.cell:hover{transform:translateY(-4px)}
+.cell.disabled{cursor:default;opacity:0.85;transform:none}
+.popup{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.6);display:flex;align-items:center;justify-content:center;visibility:hidden;opacity:0;transition:opacity .3s ease,visibility .3s}
+.popup.show{visibility:visible;opacity:1}
+.popup-content{background:#04131b;padding:30px 40px;border-radius:12px;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,0.5)}
+.popup-content h2{margin-bottom:20px;color:#fff}
+.sidebar{padding:16px;background:linear-gradient(180deg,#04131b,#021018);border-radius:12px}
+.score{display:flex;gap:10px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.msg{color:var(--muted);margin-bottom:12px}
+.small{font-size:13px;color:var(--muted)}
+.big{font-size:20px;font-weight:700}
+.btn-primary{background:var(--accent);color:white}
+footer{margin-top:14px;display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:13px}
+@media (max-width:800px){.board-and-sidebar{grid-template-columns:1fr} .sidebar{order:2}}

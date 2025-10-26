@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tic‑Tac‑Toe — Play vs Human or Computer</title>
+  <link rel="stylesheet" href="task3.css">
+</head>
+<body>
+  <div class="app">
+    <div class="header">
+      <h1>Tic‑Tac‑Toe</h1>
+      <div class="controls">
+        <label class="small">Mode
+          <select id="modeSelect">
+            <option value="human">Human vs Human</option>
+            <option value="computer">Human vs Computer</option>
+          </select>
+        </label>
+        <label class="small">You are
+          <select id="playerSelect">
+            <option value="X">X (goes first)</option>
+            <option value="O">O</option>
+          </select>
+        </label>
+        <button id="restartBtn" class="btn-primary">Restart</button>
+      </div>
+    </div>
+    <div class="board-and-sidebar">
+      <div id="board" class="board"></div>
+      <aside class="sidebar">
+        <div class="score">
+          <div>
+            <div class="small">Turn</div>
+            <div id="turnLabel" class="big">—</div>
+          </div>
+          <div style="text-align:right;">
+            <div class="small">Score</div>
+            <div class="big"><span id="scoreX">0</span> — <span id="scoreO">0</span></div>
+          </div>
+        </div>
+        <div id="statusMsg" class="msg">Choose mode and start playing.</div>
+        <button id="resetScoreBtn">Reset Score</button>
+      </aside>
+    </div>
+    <footer>
+      <div class="small">Tic Tac Toe by Atiqur Rahim</div>
+    </footer>
+  </div>
+  
+  <div class="popup" id="popup">
+    <div class="popup-content">
+      <h2 id="popupMsg"></h2>
+      <button id="popupBtn" class="btn-primary">Play Again</button>
+    </div>
+  </div>
+  
+  <script src="task3.js"></script>
+</body>
+</html>
